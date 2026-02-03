@@ -10,8 +10,11 @@ We've developed a Real-Time Intelligent Capacitor Bank Predictor – a smart gri
 Using ESP8266, PZEM Power Sensor, TA12-100 Current Sensor, and a combination of DC motors, Stepper motors and joystick-controlled loads, we built a system that:
 
 ✅ Predicts the next Active Power
+
 ✅ Calculates optimal Capacitor Bank values
+
 ✅ Recommends reactive power compensation
+
 ✅ Plots and analyzes everything in real-time using a Python desktop app integrated with Firebase Admin
 
 This project reflects our commitment to building smarter energy systems for a more efficient grid. 💡🌍
