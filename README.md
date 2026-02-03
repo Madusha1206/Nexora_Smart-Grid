@@ -18,3 +18,6 @@ Using ESP8266, PZEM Power Sensor, TA12-100 Current Sensor, and a combination of 
 ✅ Plots and analyzes everything in real-time using a Python desktop app integrated with Firebase Admin
 
 This project reflects our commitment to building smarter energy systems for a more efficient grid. 💡🌍
+
+
+check our project:   https://youtu.be/7TieVKQnO7I
